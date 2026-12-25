@@ -813,7 +813,7 @@ python -m ruff check .
 python -m mypy
 ```
 
-114 tests pass in about two seconds on Python 3.12 under Linux, with 95% coverage (branches included). Ruff and strict mypy report nothing. The workflow in [`.github/workflows/ci.yml`](.github/workflows/ci.yml) is set to repeat this on Windows and Linux, but it has not run on GitHub yet. All 114 tests also passed on the project lead's Windows computer, in about six seconds.
+114 tests pass in about two seconds on Python 3.12 under Linux, with 95% coverage (branches included). Ruff and strict mypy report nothing. The workflow in [`.github/workflows/ci.yml`](.github/workflows/ci.yml) repeats this on Windows and Linux with Python 3.12 and 3.13, and all four combinations passed on GitHub on 25 December 2026. All 114 tests also passed on the project lead's Windows computer, in about six seconds.
 
 | Risk | How a test provokes it |
 | --- | --- |
