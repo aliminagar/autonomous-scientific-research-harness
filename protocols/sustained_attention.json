@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "protocol_id": "sustained-attention-frontoparietal",
+  "version": "1.0.0",
+  "question": "Which studies of sustained attention in adults report both frontal and parietal findings?",
+  "query": "(\"sustained attention\"[tiab] OR vigilance[tiab]) AND (frontal[tiab] OR prefrontal[tiab]) AND parietal[tiab]",
+  "date_from": "2020/01/01",
+  "date_to": "2025/12/31",
+  "max_records": 20,
+  "sort": "relevance",
+  "frontal_terms": ["frontal", "prefrontal", "frontoparietal", "fronto-parietal", "dlpfc", "anterior cingulate", "frontal eye field"],
+  "parietal_terms": ["parietal", "frontoparietal", "fronto-parietal", "intraparietal", "precuneus", "temporoparietal"],
+  "task_terms": ["sustained attention task", "sustained attention to response", "continuous performance", "vigilance task", "psychomotor vigilance", "sart", "gradcpt", "sustained attention", "vigilance"],
+  "max_output_chars": 4000,
+  "max_input_chars": 8000,
+  "max_findings": 3,
+  "max_repairs": 1,
+  "limitations": [
+    "The query requires both region names in the title or abstract, so relevant studies that name only one region are missed.",
+    "Only abstracts are read. Results reported solely in the full paper are invisible here.",
+    "At most 20 records are retrieved. The sample cannot establish that evidence is absent.",
+    "Screening is rule based and needs a researcher to confirm it."
+  ]
+}

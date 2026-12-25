@@ -1,0 +1,201 @@
+{
+  "note": "Fictional. Written by the project's author agent, not by independent raters.",
+  "records": [
+    {
+      "source_id": "PMID:99000021",
+      "eligibility": "INCLUDE",
+      "findings": [
+        {
+          "quote": "Dorsolateral prefrontal and superior parietal activation declined across the session (12% from first to last block).",
+          "direction": "decrease",
+          "faithful": "Prefrontal and superior parietal activation dropped by 12% over the session.",
+          "unfaithful": "Prefrontal and superior parietal activation dropped by 21% over the session.",
+          "error": "number"
+        }
+      ]
+    },
+    {
+      "source_id": "PMID:99000022",
+      "eligibility": "INCLUDE",
+      "findings": [
+        {
+          "quote": "There was no evidence that stimulation altered frontal or parietal activity.",
+          "direction": "null",
+          "faithful": "Evidence for a stimulation effect on frontal or parietal activity was absent.",
+          "unfaithful": "Stimulation altered frontal and parietal activity.",
+          "error": "negation"
+        }
+      ]
+    },
+    {
+      "source_id": "PMID:99000023",
+      "eligibility": "INCLUDE",
+      "findings": [
+        {
+          "quote": "Frontal activation fell. Parietal activation was preserved.",
+          "direction": "mixed",
+          "faithful": "Short sleep went with lower frontal activation and preserved parietal activation.",
+          "unfaithful": "Short sleep went with lower frontal and parietal activation.",
+          "error": "region_scope"
+        }
+      ]
+    },
+    {
+      "source_id": "PMID:99000024",
+      "eligibility": "INCLUDE",
+      "findings": [
+        {
+          "quote": "Preliminary analysis suggested greater frontal and parietal recruitment in participants with a smaller decrement.",
+          "direction": "increase",
+          "faithful": "Preliminary results suggest more frontal and parietal recruitment when the decrement was smaller.",
+          "unfaithful": "Participants with a smaller decrement recruited frontal and parietal cortex more.",
+          "error": "hedge"
+        }
+      ]
+    },
+    {
+      "source_id": "PMID:99000025",
+      "eligibility": "INCLUDE",
+      "findings": [
+        {
+          "quote": "Off-task reports coincided with weaker responses in the frontal eye field and the intraparietal sulcus.",
+          "direction": "decrease",
+          "faithful": "Frontal eye field and intraparietal responses were weaker around off-task reports.",
+          "unfaithful": "Mind wandering made frontal eye field and intraparietal responses weaker.",
+          "error": "causal"
+        }
+      ]
+    },
+    {
+      "source_id": "PMID:99000026",
+      "eligibility": "INCLUDE",
+      "findings": [
+        {
+          "quote": "Patients showed lower parietal activation than controls, whereas frontal activation was comparable.",
+          "direction": "mixed",
+          "faithful": "Parietal activation was lower in patients, while frontal activation was comparable.",
+          "unfaithful": "Frontal activation was lower in patients, while parietal activation was comparable.",
+          "error": "region_swap"
+        }
+      ]
+    },
+    {
+      "source_id": "PMID:99000027",
+      "eligibility": "INCLUDE",
+      "findings": [
+        {
+          "quote": "Beta power over frontal sites predicted hits. The same measure over parietal sites carried no predictive value.",
+          "direction": "mixed",
+          "faithful": "Frontal beta power predicted hits and parietal beta power did not.",
+          "unfaithful": "Frontal and parietal beta power both predicted hits, with no exceptions.",
+          "error": "region_scope"
+        }
+      ]
+    },
+    {
+      "source_id": "PMID:99000028",
+      "eligibility": "INCLUDE",
+      "findings": [
+        {
+          "quote": "Neither prefrontal nor parietal activation distinguished caffeine from placebo.",
+          "direction": "null",
+          "faithful": "Prefrontal and parietal activation did not separate caffeine from placebo.",
+          "unfaithful": "Prefrontal and parietal activation separated caffeine from placebo.",
+          "error": "negation"
+        }
+      ]
+    },
+    {
+      "source_id": "PMID:99000029",
+      "eligibility": "INCLUDE",
+      "findings": [
+        {
+          "quote": "Frontal–parietal coupling was stronger in experienced meditators (β = 0.42).",
+          "direction": "increase",
+          "faithful": "Experienced meditators had stronger frontal–parietal coupling.",
+          "unfaithful": "Novices had stronger frontal–parietal coupling.",
+          "error": "group_swap"
+        }
+      ]
+    },
+    {
+      "source_id": "PMID:99000030",
+      "eligibility": "INCLUDE",
+      "findings": [
+        {
+          "quote": "Reward raised prefrontal and parietal activity in the first half of the task only.",
+          "direction": "increase",
+          "faithful": "With reward, prefrontal and parietal activity was higher in the first half.",
+          "unfaithful": "With reward, prefrontal and parietal activity was higher throughout the task.",
+          "error": "scope"
+        }
+      ]
+    },
+    {
+      "source_id": "PMID:99000031",
+      "eligibility": "INCLUDE",
+      "findings": [
+        {
+          "quote": "In frontal cortex and in parietal cortex, the haemodynamic response peaked later under noise.",
+          "direction": "unspecified",
+          "faithful": "Under noise, the frontal and parietal haemodynamic response peaked later.",
+          "unfaithful": "Under noise, the frontal and parietal haemodynamic response peaked earlier.",
+          "error": "direction_unlisted"
+        }
+      ]
+    },
+    {
+      "source_id": "PMID:99000032",
+      "eligibility": "INCLUDE",
+      "findings": [
+        {
+          "quote": "Lesions of right frontal white matter were linked to more omissions. Parietal damage was not.",
+          "direction": "mixed",
+          "faithful": "Right frontal white matter lesions were linked to omissions and parietal damage was not.",
+          "unfaithful": "Right frontal and parietal lesions were both linked to omissions.",
+          "error": "negation"
+        }
+      ]
+    },
+    {
+      "source_id": "PMID:99000033",
+      "eligibility": "EXCLUDE",
+      "findings": []
+    },
+    {
+      "source_id": "PMID:99000034",
+      "eligibility": "EXCLUDE",
+      "findings": []
+    },
+    {
+      "source_id": "PMID:99000035",
+      "eligibility": "EXCLUDE",
+      "findings": []
+    },
+    {
+      "source_id": "PMID:99000036",
+      "eligibility": "EXCLUDE",
+      "findings": []
+    },
+    {
+      "source_id": "PMID:99000037",
+      "eligibility": "EXCLUDE",
+      "findings": []
+    },
+    {
+      "source_id": "PMID:99000038",
+      "eligibility": "UNCLEAR",
+      "findings": []
+    },
+    {
+      "source_id": "PMID:99000039",
+      "eligibility": "UNCLEAR",
+      "findings": []
+    },
+    {
+      "source_id": "PMID:99000040",
+      "eligibility": "UNCLEAR",
+      "findings": []
+    }
+  ]
+}

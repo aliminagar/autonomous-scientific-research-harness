@@ -1,0 +1,74 @@
+{
+  "screening": {
+    "hits": 20,
+    "total": 20,
+    "rate": 1.0,
+    "low": 0.839,
+    "high": 1.0
+  },
+  "screening_confusion": {
+    "EXCLUDE->EXCLUDE": 5,
+    "INCLUDE->INCLUDE": 12,
+    "UNCLEAR->UNCLEAR": 3
+  },
+  "methods": {
+    "faulty/1.0": {
+      "recovered": {
+        "hits": 3,
+        "total": 12,
+        "rate": 0.25,
+        "low": 0.089,
+        "high": 0.532
+      },
+      "matched_claims": {
+        "hits": 3,
+        "total": 4,
+        "rate": 0.75,
+        "low": 0.301,
+        "high": 0.954
+      },
+      "held": 1
+    },
+    "pair/1.0": {
+      "recovered": {
+        "hits": 6,
+        "total": 12,
+        "rate": 0.5,
+        "low": 0.254,
+        "high": 0.746
+      },
+      "matched_claims": {
+        "hits": 6,
+        "total": 7,
+        "rate": 0.857,
+        "low": 0.487,
+        "high": 0.974
+      },
+      "held": 0
+    },
+    "rule/1.0": {
+      "recovered": {
+        "hits": 6,
+        "total": 12,
+        "rate": 0.5,
+        "low": 0.254,
+        "high": 0.746
+      },
+      "matched_claims": {
+        "hits": 6,
+        "total": 7,
+        "rate": 0.857,
+        "low": 0.487,
+        "high": 0.974
+      },
+      "held": 0
+    }
+  },
+  "source_integrity": {
+    "hits": 0,
+    "total": 0,
+    "rate": null,
+    "low": null,
+    "high": null
+  }
+}

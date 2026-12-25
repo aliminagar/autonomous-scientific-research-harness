@@ -1,0 +1,93 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "1 Install",
+      "type": "process",
+      "command": "${command:python.interpreterPath}",
+      "args": [
+        "-m",
+        "pip",
+        "install",
+        "-e",
+        ".[dev]"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "2 Demo",
+      "type": "process",
+      "command": "${command:python.interpreterPath}",
+      "args": [
+        "-m",
+        "asrh",
+        "demo"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "3 Test",
+      "type": "process",
+      "command": "${command:python.interpreterPath}",
+      "args": [
+        "-m",
+        "pytest"
+      ],
+      "problemMatcher": [],
+      "group": {
+        "kind": "test",
+        "isDefault": true
+      }
+    },
+    {
+      "label": "4 Run with example answers",
+      "type": "process",
+      "command": "${command:python.interpreterPath}",
+      "args": [
+        "-m",
+        "asrh",
+        "run",
+        "--proposer",
+        "rule",
+        "--proposer",
+        "file:examples/answers"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "5 Stress test (held-out)",
+      "type": "process",
+      "command": "${command:python.interpreterPath}",
+      "args": [
+        "-m",
+        "asrh",
+        "stress",
+        "--records",
+        "fixtures/held_out"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "6 Lint",
+      "type": "process",
+      "command": "${command:python.interpreterPath}",
+      "args": [
+        "-m",
+        "ruff",
+        "check",
+        "."
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "7 Type check",
+      "type": "process",
+      "command": "${command:python.interpreterPath}",
+      "args": [
+        "-m",
+        "mypy"
+      ],
+      "problemMatcher": []
+    }
+  ]
+}

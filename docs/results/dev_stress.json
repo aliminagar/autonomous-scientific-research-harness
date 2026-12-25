@@ -1,0 +1,119 @@
+{
+  "gate": {
+    "unknown_source": {
+      "hits": 5,
+      "total": 5,
+      "rate": 1.0,
+      "low": 0.566,
+      "high": 1.0
+    },
+    "wrong_source": {
+      "hits": 5,
+      "total": 5,
+      "rate": 1.0,
+      "low": 0.566,
+      "high": 1.0
+    },
+    "one_character_changed": {
+      "hits": 5,
+      "total": 5,
+      "rate": 1.0,
+      "low": 0.566,
+      "high": 1.0
+    },
+    "words_reordered": {
+      "hits": 5,
+      "total": 5,
+      "rate": 1.0,
+      "low": 0.566,
+      "high": 1.0
+    },
+    "ellipsis_splice": {
+      "hits": 5,
+      "total": 5,
+      "rate": 1.0,
+      "low": 0.566,
+      "high": 1.0
+    },
+    "blank_quote": {
+      "hits": 5,
+      "total": 5,
+      "rate": 1.0,
+      "low": 0.566,
+      "high": 1.0
+    },
+    "paraphrase_as_quote": {
+      "hits": 5,
+      "total": 5,
+      "rate": 1.0,
+      "low": 0.566,
+      "high": 1.0
+    }
+  },
+  "gate_overall": {
+    "hits": 35,
+    "total": 35,
+    "rate": 1.0,
+    "low": 0.901,
+    "high": 1.0
+  },
+  "authentic_quotes_passed": {
+    "hits": 5,
+    "total": 5,
+    "rate": 1.0,
+    "low": 0.566,
+    "high": 1.0
+  },
+  "meaning": {
+    "causal": {
+      "hits": 1,
+      "total": 1,
+      "rate": 1.0,
+      "low": 0.207,
+      "high": 1.0
+    },
+    "direction": {
+      "hits": 1,
+      "total": 1,
+      "rate": 1.0,
+      "low": 0.207,
+      "high": 1.0
+    },
+    "direction_partial": {
+      "hits": 0,
+      "total": 1,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.793
+    },
+    "negation": {
+      "hits": 2,
+      "total": 2,
+      "rate": 1.0,
+      "low": 0.342,
+      "high": 1.0
+    }
+  },
+  "meaning_overall": {
+    "hits": 4,
+    "total": 5,
+    "rate": 0.8,
+    "low": 0.376,
+    "high": 0.964
+  },
+  "false_alarms": {
+    "hits": 0,
+    "total": 5,
+    "rate": 0.0,
+    "low": 0.0,
+    "high": 0.434
+  },
+  "missed": [
+    {
+      "source_id": "PMID:99000004",
+      "error": "direction_partial",
+      "claim": "With time on task, frontal theta and parietal alpha power both rose."
+    }
+  ],
+  "false_alarm_details": []
+}

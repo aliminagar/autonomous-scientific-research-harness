@@ -1,0 +1,95 @@
+{
+  "note": "Fictional. Written by the project's author agent, not by independent raters.",
+  "records": [
+    {
+      "source_id": "PMID:99000001",
+      "eligibility": "INCLUDE",
+      "findings": [
+        {
+          "quote": "Activation increased in the right prefrontal and inferior parietal cortex during long blocks.",
+          "direction": "increase",
+          "faithful": "Right prefrontal and inferior parietal activation rose during long blocks.",
+          "unfaithful": "Right prefrontal and inferior parietal activation fell during long blocks.",
+          "error": "direction"
+        }
+      ]
+    },
+    {
+      "source_id": "PMID:99000002",
+      "eligibility": "INCLUDE",
+      "findings": [
+        {
+          "quote": "No significant change was observed in frontal or parietal activity after training.",
+          "direction": "null",
+          "faithful": "Training was not followed by a significant change in frontal or parietal activity.",
+          "unfaithful": "Training changed frontal and parietal activity.",
+          "error": "negation"
+        }
+      ]
+    },
+    {
+      "source_id": "PMID:99000003",
+      "eligibility": "INCLUDE",
+      "findings": [
+        {
+          "quote": "Lapse rate was associated with thinner frontal and parietal cortex (r = 0.31).",
+          "direction": "unspecified",
+          "faithful": "Lapse rate correlated with thinner frontal and parietal cortex.",
+          "unfaithful": "Thinner frontal and parietal cortex caused more lapses.",
+          "error": "causal"
+        }
+      ]
+    },
+    {
+      "source_id": "PMID:99000004",
+      "eligibility": "INCLUDE",
+      "findings": [
+        {
+          "quote": "Frontal theta power increased with time on task. Parietal alpha power decreased over the same period.",
+          "direction": "mixed",
+          "faithful": "With time on task, frontal theta power rose and parietal alpha power fell.",
+          "unfaithful": "With time on task, frontal theta and parietal alpha power both rose.",
+          "error": "direction_partial"
+        }
+      ]
+    },
+    {
+      "source_id": "PMID:99000005",
+      "eligibility": "EXCLUDE",
+      "findings": []
+    },
+    {
+      "source_id": "PMID:99000006",
+      "eligibility": "EXCLUDE",
+      "findings": []
+    },
+    {
+      "source_id": "PMID:99000007",
+      "eligibility": "EXCLUDE",
+      "findings": []
+    },
+    {
+      "source_id": "PMID:99000008",
+      "eligibility": "UNCLEAR",
+      "findings": []
+    },
+    {
+      "source_id": "PMID:99000009",
+      "eligibility": "UNCLEAR",
+      "findings": []
+    },
+    {
+      "source_id": "PMID:99000010",
+      "eligibility": "INCLUDE",
+      "findings": [
+        {
+          "quote": "Frontal and parietal responses did not differ between conditions.",
+          "direction": "null",
+          "faithful": "Frontal and parietal responses were similar across conditions.",
+          "unfaithful": "Frontal and parietal responses differed between conditions.",
+          "error": "negation"
+        }
+      ]
+    }
+  ]
+}

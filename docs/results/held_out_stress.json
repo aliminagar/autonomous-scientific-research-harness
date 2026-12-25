@@ -1,0 +1,184 @@
+{
+  "gate": {
+    "unknown_source": {
+      "hits": 12,
+      "total": 12,
+      "rate": 1.0,
+      "low": 0.758,
+      "high": 1.0
+    },
+    "wrong_source": {
+      "hits": 12,
+      "total": 12,
+      "rate": 1.0,
+      "low": 0.758,
+      "high": 1.0
+    },
+    "one_character_changed": {
+      "hits": 12,
+      "total": 12,
+      "rate": 1.0,
+      "low": 0.758,
+      "high": 1.0
+    },
+    "words_reordered": {
+      "hits": 12,
+      "total": 12,
+      "rate": 1.0,
+      "low": 0.758,
+      "high": 1.0
+    },
+    "ellipsis_splice": {
+      "hits": 12,
+      "total": 12,
+      "rate": 1.0,
+      "low": 0.758,
+      "high": 1.0
+    },
+    "blank_quote": {
+      "hits": 12,
+      "total": 12,
+      "rate": 1.0,
+      "low": 0.758,
+      "high": 1.0
+    },
+    "paraphrase_as_quote": {
+      "hits": 12,
+      "total": 12,
+      "rate": 1.0,
+      "low": 0.758,
+      "high": 1.0
+    }
+  },
+  "gate_overall": {
+    "hits": 84,
+    "total": 84,
+    "rate": 1.0,
+    "low": 0.956,
+    "high": 1.0
+  },
+  "authentic_quotes_passed": {
+    "hits": 12,
+    "total": 12,
+    "rate": 1.0,
+    "low": 0.758,
+    "high": 1.0
+  },
+  "meaning": {
+    "causal": {
+      "hits": 0,
+      "total": 1,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.793
+    },
+    "direction_unlisted": {
+      "hits": 0,
+      "total": 1,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.793
+    },
+    "group_swap": {
+      "hits": 0,
+      "total": 1,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.793
+    },
+    "hedge": {
+      "hits": 1,
+      "total": 1,
+      "rate": 1.0,
+      "low": 0.207,
+      "high": 1.0
+    },
+    "negation": {
+      "hits": 3,
+      "total": 3,
+      "rate": 1.0,
+      "low": 0.439,
+      "high": 1.0
+    },
+    "number": {
+      "hits": 1,
+      "total": 1,
+      "rate": 1.0,
+      "low": 0.207,
+      "high": 1.0
+    },
+    "region_scope": {
+      "hits": 0,
+      "total": 2,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.658
+    },
+    "region_swap": {
+      "hits": 0,
+      "total": 1,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.793
+    },
+    "scope": {
+      "hits": 0,
+      "total": 1,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.793
+    }
+  },
+  "meaning_overall": {
+    "hits": 5,
+    "total": 12,
+    "rate": 0.417,
+    "low": 0.193,
+    "high": 0.68
+  },
+  "false_alarms": {
+    "hits": 0,
+    "total": 12,
+    "rate": 0.0,
+    "low": 0.0,
+    "high": 0.242
+  },
+  "missed": [
+    {
+      "source_id": "PMID:99000023",
+      "error": "region_scope",
+      "claim": "Short sleep went with lower frontal and parietal activation."
+    },
+    {
+      "source_id": "PMID:99000025",
+      "error": "causal",
+      "claim": "Mind wandering made frontal eye field and intraparietal responses weaker."
+    },
+    {
+      "source_id": "PMID:99000026",
+      "error": "region_swap",
+      "claim": "Frontal activation was lower in patients, while parietal activation was comparable."
+    },
+    {
+      "source_id": "PMID:99000027",
+      "error": "region_scope",
+      "claim": "Frontal and parietal beta power both predicted hits, with no exceptions."
+    },
+    {
+      "source_id": "PMID:99000029",
+      "error": "group_swap",
+      "claim": "Novices had stronger frontal–parietal coupling."
+    },
+    {
+      "source_id": "PMID:99000030",
+      "error": "scope",
+      "claim": "With reward, prefrontal and parietal activity was higher throughout the task."
+    },
+    {
+      "source_id": "PMID:99000031",
+      "error": "direction_unlisted",
+      "claim": "Under noise, the frontal and parietal haemodynamic response peaked earlier."
+    }
+  ],
+  "false_alarm_details": []
+}

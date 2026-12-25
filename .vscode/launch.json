@@ -1,0 +1,29 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug: demo",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "asrh",
+      "args": [
+        "demo"
+      ],
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Debug: run on development records",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "asrh",
+      "args": [
+        "run",
+        "--proposer",
+        "rule",
+        "--proposer",
+        "faulty"
+      ],
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}
